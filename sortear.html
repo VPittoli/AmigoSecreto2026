@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lista de Nomes</title>
+  <link rel="stylesheet" href="css/sortear.css">
+
+</head>
+<body>
+
+  <div class="container">
+    <h1>Selecione um Nome</h1>
+
+    <div class="grid">
+        <button data-senha="chave10" data-link="Sonia.html">Vó Sônia</button>
+        <button data-senha="copo24" data-link="VoZe.html">Vô Zé</button>
+        <button data-senha="livro7" data-link="Vinicius.html">Vinicius</button>
+        <button data-senha="bola15" data-link="Thiago.html">Thiago</button>
+        <button data-senha="mesa8" data-link="Claudiane.html">Claudiane</button>
+        <button data-senha="relogio30" data-link="SrSergio.html">Sr. Sérgio</button>
+        <button data-senha="cadeira12" data-link="Theodoro.html">Theodoro</button>
+        <button data-senha="caneta5" data-link="Cassia.html">Cássia</button>
+        <button data-senha="oculos19" data-link="Felipe.html">Felipe</button>
+        <button data-senha="lampada4" data-link="Leonardo.html">Leonardo</button>
+        <button data-senha="bolsa11" data-link="Camila.html">Camila</button>
+        <button data-senha="martelo22" data-link="Marcelo.html">Marcelo</button>
+        <button data-senha="fone9" data-link="Eric.html">Eric</button>
+        <button data-senha="janela14" data-link="Carina.html">Carina</button>
+        <button data-senha="prato6" data-link="Jorge.html">Jorge</button>
+        <button data-senha="espelho18" data-link="Elisa.html">Elisa</button>
+        <button data-senha="caderno3" data-link="Maira.html">Maíra</button>
+        <button data-senha="apito27" data-link="Jorginho.html">Jorginho</button>
+        <button data-senha="tesoura16" data-link="Caroline.html">Caroline</button>
+        <button data-senha="garrafa21" data-link="Flavio.html">Flavio</button>
+        <button data-senha="bussola13" data-link="Nikolai.html">Nikolai</button>
+        <button data-senha="pincel2" data-link="Maya.html">Maya</button>
+        <button data-senha="mochila25" data-link="Ingrid.html">Ingrid</button>
+    </div>
+  </div>
+</body>
+
+
+    <script>
+  document.querySelectorAll("button").forEach(botao => {
+    botao.addEventListener("click", () => {
+
+      const senhaCorreta = botao.dataset.senha;
+      const linkDestino = botao.dataset.link;
+
+      const senhaDigitada = prompt("Digite a senha:");
+
+      if (senhaDigitada === senhaCorreta) {
+        window.location.href = linkDestino;
+      } else if (senhaDigitada !== null) {
+        alert("SENHA INCORRETA.");
+      }
+    });
+  });
+</script>
+
+</html>
